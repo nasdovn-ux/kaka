@@ -1,6 +1,5 @@
 Option Explicit
 
-
 ' Public tokens() As Token
 ' Public idx As Integer
 Public dicConfig As Dictionary
